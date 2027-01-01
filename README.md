@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="images/banner.png" alt="TPG Client" width="100%">
+<img src="images/hero.svg" alt="TPG Client: your versions, mods, worlds and friends in one place. The moon rises over a blocky forest." width="100%">
 
 <br><br>
-
-**One launcher for your versions, mods, worlds and friends.**
 
 [Features](#features) · [Screenshots](#screenshots) · [Requirements](#requirements) · [Security](#security-and-privacy) · [Contact](#contact)
 
@@ -19,6 +17,16 @@
 > TPG Client is in development. The first public version will be available under [Releases](https://github.com/darktpg/tpg-client/releases).
 
 TPG Client combines a lightweight desktop launcher with an optional client mod. Pick a version, add your mods and play. Everything else, from the right Java version to missing dependencies, is handled for you.
+
+<img src="images/modules.svg" alt="Some of the modules: FPS, coordinates, zoom, keystrokes, armor, death point, friends, fullbright, capes and more" width="100%">
+
+## Your HUD, your rules
+
+Drag anything anywhere and scale it with the mouse wheel. That includes Minecraft's own scoreboard, chat and hotbar.
+
+<img src="images/hud.webp" alt="Dragging the FPS display and keystrokes across the screen, resizing them, walking, clicking and zooming" width="100%">
+
+<sub>Recorded in our interactive demo. In game it works the same way.</sub>
 
 ## Features
 
@@ -97,9 +105,14 @@ TPG Client is published by **DarkTPG**.
 - Questions, feedback and business inquiries: [info@darktpg.de](mailto:info@darktpg.de)
 - Bug reports and ideas: [GitHub Issues](https://github.com/darktpg/tpg-client/issues)
 
----
+<br>
 
 <div align="center">
+
+<img src="images/sunrise.svg" alt="Night turns into morning over the forest. See you at sunrise." width="100%">
+
+<br><br>
+
 <sub>© 2027 DarkTPG. All rights reserved.</sub><br>
 <sub>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sub>
 </div>
