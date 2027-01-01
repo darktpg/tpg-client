@@ -1,53 +1,96 @@
 <div align="center">
 
-<img src="images/logo.png" alt="TPG Client logo" width="128">
+<img src="images/banner.png" alt="TPG Client" width="100%">
 
-# TPG Client
+<br><br>
 
-**A custom launcher for Minecraft: Java Edition with an optional Fabric client mod**
+**One launcher for your versions, mods, worlds and friends.**
 
-In development · not yet released · German user interface
+[Features](#features) · [Screenshots](#screenshots) · [Requirements](#requirements) · [Security](#security-and-privacy) · [Contact](#contact)
 
-<img src="images/titel.jpg" alt="Custom title screen" width="100%">
+![Status](https://img.shields.io/badge/status-in_development-3b82f6?style=flat-square)
+![Platforms](https://img.shields.io/badge/platforms-Windows_·_macOS_·_Linux-1e293b?style=flat-square)
+![Client mod](https://img.shields.io/badge/client_mod-1.21.11-1e293b?style=flat-square)
+![Language](https://img.shields.io/badge/interface-German-1e293b?style=flat-square)
 
 </div>
 
+> [!NOTE]
+> TPG Client is in development. The first public version will be available under [Releases](https://github.com/darktpg/tpg-client/releases).
+
+TPG Client combines a lightweight desktop launcher with an optional client mod. Pick a version, add your mods and play. Everything else, from the right Java version to missing dependencies, is handled for you.
+
 ## Features
 
-**Launcher**
-- Downloads and starts Minecraft (Vanilla and Fabric, 1.14 and newer), including the matching Java version
-- Mod search via Modrinth with dependency and conflict checks
-- Presets you can share and switch between game versions, with worlds backed up before a version change
-- Host your own Minecraft server
+### Launcher
 
-**Client mod (1.21.11)**
-- Custom title screen, module menu, HUD editor and screenshot gallery
-- Friends and chat
+| | |
+| :--- | :--- |
+| **Every version** | Vanilla and Fabric for Minecraft 1.14 and newer, with the matching Java version installed automatically |
+| **Presets** | Separate sets of mods and settings. Duplicate them, share them with a code or undo a change |
+| **Built-in store** | Mods, resource packs and shaders from Modrinth, with dependency and conflict checks |
+| **Safe upgrades** | Move a preset to a new Minecraft version and see which mods are ready. Worlds are backed up first |
+| **Shared worlds** | Worlds, resource packs and shaders are available in every preset |
+| **Your own server** | Run Vanilla, Paper, Spigot, Bukkit, Fabric, Quilt, Forge or NeoForge servers on your own computer |
+| **Skins and capes** | Manage your skins and choose a cape that other TPG Client players can see |
+| **Automatic updates** | Signed updates are installed when the launcher starts |
+
+### Client mod
+
+- **More than 30 modules** such as FPS, ping, coordinates, keystrokes, armor, zoom and freelook
+- **HUD editor** to move and scale everything, including Minecraft's own scoreboard and chat, with a separate layout per server if you like
+- **Custom title screen** where you can add and change mods. The game then restarts on its own
+- **Screenshot gallery** with sharing and resolutions up to 4K
+
+### Community
+
+- **Friends and chat** in the launcher and in game, including joining a friend's server
+- **Profiles** with banner, description and links. You decide who can see them
+- **Role badges** next to player names in chat, in the player list and above players
+- **TPG Crew:** players with *TPG* in their Minecraft name get extra colors, banners and a custom title
 
 ## Screenshots
 
-Taken with test data.
+<img src="images/titel.jpg" alt="Custom title screen" width="100%">
 
 | Module menu | HUD editor |
 | :---: | :---: |
 | <img src="images/module.jpg" alt="Module menu"> | <img src="images/hud.jpg" alt="HUD editor"> |
-| **Add mods in game** | **Friends and chat** |
-| <img src="images/mods.jpg" alt="Mod search"> | <img src="images/freunde.jpg" alt="Friends and chat"> |
+| **Mods in game** | **Friends and chat** |
+| <img src="images/mods.jpg" alt="Mod search in game"> | <img src="images/freunde.jpg" alt="Friends and chat"> |
 
-## Sign-in and security
+<sub>Screenshots show sample data and may differ from the released version.</sub>
 
-- Players sign in with their own Microsoft account (OAuth 2.0 authorization code with PKCE, device code as fallback)
-- A purchased copy of Minecraft: Java Edition is required
-- No cracked play, and no bypassing of authentication or license checks
-- Login tokens are stored encrypted on the user's device and are never logged
-- Game files are not redistributed; they are downloaded from the official sources
+## Requirements
 
-## Status
+- A purchased copy of **Minecraft: Java Edition** and the Microsoft account it belongs to
+- Windows, macOS or Linux (64-bit)
+- Minecraft **1.21.11** with Fabric for the client mod. The launcher itself supports other versions as well
 
-The Microsoft sign-in is implemented and tested against simulated services. Testing with real accounts is waiting for the approval of the application ID. Windows and Linux builds are still untested.
+## Security and privacy
+
+- **Official sign-in.** You enter your password only on Microsoft's website, never in the launcher.
+- **Protected tokens.** Sign-in tokens are stored encrypted on your device and are never logged.
+- **Original files.** Minecraft is downloaded from the official sources. Game files are not redistributed.
+- **Fair play.** No cracked accounts and no bypassing of license checks.
+- **Your address stays private.** Servers you host are reached through a relay, so players do not see your IP address.
+
+Found a security issue? Please follow the [security policy](SECURITY.md).
+
+## Project status
+
+The launcher and the client mod are implemented and being tested. Microsoft sign-in is awaiting approval for the Minecraft services, and the Windows and Linux builds still need testing before the first release.
+
+## Contact
+
+TPG Client is published by **DarkTPG**.
+
+- Questions, feedback and business inquiries: [info@darktpg.de](mailto:info@darktpg.de)
+- Bug reports and ideas: [GitHub Issues](https://github.com/darktpg/tpg-client/issues)
 
 ---
 
 <div align="center">
+<sub>© 2027 DarkTPG. All rights reserved.</sub><br>
 <sub>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</sub>
 </div>
