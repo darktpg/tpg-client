@@ -27,8 +27,11 @@ TPG Client combines a lightweight desktop launcher with an optional client mod. 
 | | |
 | :--- | :--- |
 | **Every version** | Vanilla and Fabric for Minecraft 1.14 and newer, with the matching Java version installed automatically |
-| **Presets** | Separate sets of mods and settings. Duplicate them, share them with a code or undo a change |
+| **Presets** | Separate sets of mods and settings. Duplicate them, undo a change, or share them with a code or directly with a friend |
+| **Quick setup** | Three short steps on first launch: sign in, pick a performance level and get a ready-to-play preset |
 | **Built-in store** | Mods, resource packs and shaders from Modrinth, with dependency and conflict checks |
+| **Modpacks** | Turn Fabric modpacks from Modrinth or your own `.mrpack` files into a preset |
+| **Shader settings** | Adjust shader options in the launcher, without starting the game |
 | **Safe upgrades** | Move a preset to a new Minecraft version and see which mods are ready. Worlds are backed up first |
 | **Shared worlds** | Worlds, resource packs and shaders are available in every preset |
 | **Your own server** | Run Vanilla, Paper, Spigot, Bukkit, Fabric, Quilt, Forge or NeoForge servers on your own computer |
@@ -37,14 +40,18 @@ TPG Client combines a lightweight desktop launcher with an optional client mod. 
 
 ### Client mod
 
-- **More than 30 modules** such as FPS, ping, coordinates, keystrokes, armor, zoom and freelook
+- **More than 40 modules** such as FPS, ping, coordinates, keystrokes, armor, zoom and freelook
+- **Module profiles** with their own modules and layout. Start from a template for PvP, building or recording, switch with a key or link a profile to a server
+- **Favorites** keep the modules you use most at the top of the menu
 - **HUD editor** to move and scale everything, including Minecraft's own scoreboard and chat, with a separate layout per server if you like
+- **Matching menus** for worlds, servers and the pause screen, sized automatically for your display
 - **Custom title screen** where you can add and change mods. The game then restarts on its own
 - **Screenshot gallery** with sharing and resolutions up to 4K
 
 ### Community
 
 - **Friends and chat** in the launcher and in game, including joining a friend's server
+- **Play together without a server:** open your own world to friends from the pause menu
 - **Profiles** with banner, description and links. You decide who can see them
 - **Role badges** next to player names in chat, in the player list and above players
 - **TPG Crew:** players with *TPG* in their Minecraft name get extra colors, banners and a custom title
@@ -53,11 +60,13 @@ TPG Client combines a lightweight desktop launcher with an optional client mod. 
 
 <img src="images/titel.jpg" alt="Custom title screen" width="100%">
 
-| Module menu | HUD editor |
+| In game | Module menu |
 | :---: | :---: |
-| <img src="images/module.jpg" alt="Module menu"> | <img src="images/hud.jpg" alt="HUD editor"> |
-| **Mods in game** | **Friends and chat** |
-| <img src="images/mods.jpg" alt="Mod search in game"> | <img src="images/freunde.jpg" alt="Friends and chat"> |
+| <img src="images/hud.jpg" alt="Snowy village at dusk with the TPG Client HUD"> | <img src="images/module.jpg" alt="Module menu with favorites and settings"> |
+| **Pause menu** | **Mods in game** |
+| <img src="images/pause.jpg" alt="Pause menu"> | <img src="images/mods.jpg" alt="Mod search in game"> |
+| **Launcher** | **Friends and shared presets** |
+| <img src="images/launcher.jpg" alt="Launcher start page"> | <img src="images/freunde.jpg" alt="Friends, chat and a shared preset"> |
 
 <sub>Screenshots show sample data and may differ from the released version.</sub>
 
