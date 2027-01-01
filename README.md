@@ -13,8 +13,11 @@
 
 </div>
 
-> [!NOTE]
-> TPG Client is in development. The first public version will be available under [Releases](https://github.com/darktpg/tpg-client/releases).
+> [!IMPORTANT]
+> **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**<br>
+> You need to own Minecraft: Java Edition and sign in with the Microsoft account it belongs to.
+
+TPG Client is in development. The first public version will be available under [Releases](https://github.com/darktpg/tpg-client/releases).
 
 TPG Client combines a lightweight desktop launcher with an optional client mod. Pick a version, add your mods and play. Everything else, from the right Java version to missing dependencies, is handled for you.
 
@@ -24,9 +27,9 @@ TPG Client combines a lightweight desktop launcher with an optional client mod. 
 
 Drag anything anywhere and scale it with the mouse wheel. That includes Minecraft's own scoreboard, chat and hotbar.
 
-<img src="images/hud.webp" alt="Dragging the FPS display and keystrokes across the screen, resizing them, walking, clicking and zooming" width="100%">
+<img src="images/hud.webp" alt="Dragging the FPS display and keystrokes across the screen and resizing them" width="100%">
 
-<sub>Recorded in our interactive demo. In game it works the same way.</sub>
+<sub>Recorded in our interactive demo in front of an in-game picture. In game it works the same way.</sub>
 
 ## Features
 
@@ -43,7 +46,7 @@ Drag anything anywhere and scale it with the mouse wheel. That includes Minecraf
 | **Safe upgrades** | Move a preset to a new Minecraft version and see which mods are ready. Worlds are backed up first |
 | **Shared worlds** | Worlds, resource packs and shaders are available in every preset |
 | **Your own server** | Run Vanilla, Paper, Spigot, Bukkit, Fabric, Quilt, Forge or NeoForge servers on your own computer |
-| **Skins and capes** | Manage your skins and choose a cape that other TPG Client players can see |
+| **Skins and capes** | Manage your skins and choose a free TPG cape. TPG capes are visible only to other TPG Client players and never change the official capes on your Minecraft account |
 | **Automatic updates** | Signed updates are installed when the launcher starts |
 
 ### Client mod
@@ -66,7 +69,11 @@ Drag anything anywhere and scale it with the mouse wheel. That includes Minecraf
 
 ## Screenshots
 
-<img src="images/titel.jpg" alt="Custom title screen" width="100%">
+The interface is currently in German.
+
+<img src="images/titel.jpg" alt="Custom title screen with singleplayer, multiplayer, modules, mods, friends, screenshots, options and quit" width="100%">
+
+<sub>Title screen: Singleplayer (*Einzelspieler*), Multiplayer (*Mehrspieler*) and below them modules, mods, friends, screenshots, options and quit.</sub>
 
 | In game | Module menu |
 | :---: | :---: |
@@ -76,7 +83,7 @@ Drag anything anywhere and scale it with the mouse wheel. That includes Minecraf
 | **Launcher** | **Friends and shared presets** |
 | <img src="images/launcher.jpg" alt="Launcher start page"> | <img src="images/freunde.jpg" alt="Friends, chat and a shared preset"> |
 
-<sub>Screenshots show sample data and may differ from the released version.</sub>
+<sub>Screenshots show sample names and sample data from our test environment and may differ from the released version.</sub>
 
 ## Requirements
 
@@ -89,7 +96,7 @@ Drag anything anywhere and scale it with the mouse wheel. That includes Minecraf
 - **Official sign-in.** You enter your password only on Microsoft's website, never in the launcher.
 - **Protected tokens.** Sign-in tokens are stored encrypted on your device and are never logged.
 - **Original files.** Minecraft is downloaded from the official sources. Game files are not redistributed.
-- **Fair play.** No cracked accounts and no bypassing of license checks.
+- **Licensed players only.** No cracked accounts and no bypassing of license checks. Ownership of the game is checked through the official Minecraft services.
 - **Your address stays private.** Servers you host are reached through a relay, so players do not see your IP address.
 
 Found a security issue? Please follow the [security policy](SECURITY.md).
